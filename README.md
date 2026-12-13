@@ -1,72 +1,173 @@
+<div align="center">
+
 # Hi, I'm Himanshu Rana 👋
 
-### Product Manager | AI Product Builder
+### Product Manager · AI Product Builder
 
-I work at the intersection of **product thinking, AI and application development**. I enjoy turning user problems into clearly scoped product experiences — from discovery and requirements to prototypes, evaluation and iteration.
+Turning user problems into clear product experiences and practical AI-powered prototypes.
 
-My focus is on building practical AI-enabled products while strengthening the technical foundations behind them.
+[![GitHub](https://img.shields.io/badge/GitHub-himanshurana7522-181717?style=for-the-badge&logo=github)](https://github.com/himanshurana7522)
+[![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:himanshurana7522@gmail.com)
 
----
-
-## What I work on
-
-- **Product management:** problem framing, product discovery, user journeys, PRDs, user stories, prioritisation and MVP definition
-- **AI product design:** LLM-powered product concepts, prompt design, AI workflow thinking, evaluation and responsible AI considerations
-- **Prototyping:** turning product ideas into interactive application prototypes with AI-assisted development tools
-- **Technical foundations:** C, C++, Python (foundational), APIs, databases and cloud computing
-
-## Selected projects
-
-### [MakeMyTrip AI Trip Assistant](https://github.com/himanshurana7522/makemytrip-ai-trip-assistant)
-An independent AI product management case study exploring a trust-aware, personalised travel-planning assistant. Includes product strategy, a lightweight PRD, prototype, an eight-case evaluation and Airtable workflow documentation.
-
-- IIT Roorkee AI Product Management programme assignment
-- Assessment score: **8.2**
-- [Open the AI prototype](https://ai.studio/apps/57b05f42-d6c8-4c21-8d47-850be9142762?fullscreenApplet=true)
-
-### [SPACEZ — Review Intelligence](https://github.com/himanshurana7522/spacez-review-intelligence)
-An AI-assisted hospitality review intelligence product concept focused on converting guest feedback into evidence-backed operational actions, with human review and accountable issue ownership.
-
-- Includes product case study, PRD, prototype scope, evaluation approach and governance considerations
-- [Explore the Caretaker IQ prototype](https://caretake-hub.lovable.app/)
-
-### [Closho — Product Case Study](https://github.com/himanshurana7522/closho-product-case-study)
-A hyperlocal fashion commerce product concept connecting customers with nearby stores through product discovery, store selection and local fulfilment workflows.
-
-- Covers product strategy, customer journeys, requirements, customer app and admin operations
-- [Customer app prototype](https://closho.vercel.app) · [Admin panel prototype](https://closho-admin.vercel.app/login)
+</div>
 
 ---
 
-## Skills & tools
+<table>
+<tr>
+<td width="58%" valign="top">
 
-**Product:** Product discovery, problem framing, user journeys, PRDs, user stories, acceptance criteria, MVP scoping, prioritisation, roadmaps and product metrics
+## 👨‍💻 About me
 
-**AI:** Prompt engineering, LLM fundamentals, AI agent concepts, AI workflow design, evaluation fundamentals and responsible AI
+I work at the intersection of **product thinking, AI and application development**. I enjoy taking an idea from problem framing and requirements through user journeys, prototyping, evaluation and iteration.
 
-**Programming & technical foundations:** C, C++, Python (foundational), REST API concepts, JSON, database fundamentals and cloud computing
+- 🎯 Focus: **AI product management and product building**
+- 🧩 Interested in: product discovery, MVPs, LLM-powered experiences and responsible AI
+- 🛠️ Approach: user-focused, evidence-aware and prototype-driven
+- 📚 Currently pursuing: **BCA — IGNOU**
 
-**Tools:** Airtable, Antigravity, Lovable, Google AI Studio, Figma, n8n, Jira, Slack, Notion, Gamma, ChatGPT and Poe
+</td>
+<td width="42%" valign="top">
 
-## Education
+## 🎓 Education
 
-- **Bachelor of Computer Applications (BCA)** — IGNOU *(pursuing)*
-- **AI Product Management Certificate** — iHub DivyaSampark, IIT Roorkee *(completed)*
-- **Diploma in Cloud Computing** — Jetking *(completed)*
-- **Yuva AI for All** — NASSCOM *(completed)*
-- **Diploma in Computer Applications** *(completed)*
+- **AI Product Management**  
+  iHub DivyaSampark, IIT Roorkee
+- **Diploma in Cloud Computing**  
+  Jetking
+- **Yuva AI for All**  
+  NASSCOM
+- **BCA**  
+  IGNOU · Pursuing
 
-## Currently learning
+</td>
+</tr>
+</table>
 
-AI product development, agentic workflows, retrieval-augmented generation (RAG), LLM fundamentals and practical software development.
+## 🚀 Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ✈️ MakeMyTrip AI Trip Assistant
+
+An independent product case study for a trust-aware, personalised travel-planning assistant.
+
+- Product strategy, PRD and prototype
+- Eight-case evaluation and Airtable workflow
+- IIT Roorkee programme assignment · **Score: 8.2**
+
+[![Repository](https://img.shields.io/badge/Explore-Repository-2F80ED?style=flat-square&logo=github)](https://github.com/himanshurana7522/makemytrip-ai-trip-assistant)
+[![Prototype](https://img.shields.io/badge/View-AI%20Prototype-7B61FF?style=flat-square)](https://ai.studio/apps/57b05f42-d6c8-4c21-8d47-850be9142762?fullscreenApplet=true)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏨 SPACEZ — Review Intelligence
+
+An AI-assisted hospitality concept that turns guest feedback into evidence-backed operational actions.
+
+- Product case study and PRD
+- Evaluation approach and governance considerations
+- Caretaker IQ prototype
+
+[![Repository](https://img.shields.io/badge/Explore-Repository-2F80ED?style=flat-square&logo=github)](https://github.com/himanshurana7522/spacez-review-intelligence)
+[![Prototype](https://img.shields.io/badge/View-Prototype-7B61FF?style=flat-square)](https://caretake-hub.lovable.app/)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🛍️ Closho — Hyperlocal Fashion Commerce
+
+A product concept connecting customers with nearby fashion stores through discovery, store selection and local fulfilment workflows.
+
+**Product work:** strategy · customer journeys · requirements · customer app · admin operations
+
+[![Repository](https://img.shields.io/badge/Explore-Case%20Study-2F80ED?style=flat-square&logo=github)](https://github.com/himanshurana7522/closho-product-case-study)
+[![Customer app](https://img.shields.io/badge/Customer-App-111827?style=flat-square)](https://closho.vercel.app)
+[![Admin panel](https://img.shields.io/badge/Admin-Prototype-111827?style=flat-square)](https://closho-admin.vercel.app/login)
+
+</td>
+</tr>
+</table>
+
+## 🧰 Skills & toolkit
+
+<table>
+<tr>
+<th align="left">Product</th>
+<th align="left">AI & technical</th>
+<th align="left">Tools</th>
+</tr>
+<tr>
+<td valign="top">
+
+- Product discovery
+- Problem framing
+- User journeys
+- PRDs & user stories
+- Acceptance criteria
+- MVP scoping
+- Prioritisation
+- Product metrics
+
+</td>
+<td valign="top">
+
+- Prompt engineering
+- LLM fundamentals
+- AI workflow design
+- AI agent concepts
+- Evaluation fundamentals
+- Responsible AI
+- C & C++
+- Python · Foundational
+- APIs, JSON & databases
+- Cloud computing
+
+</td>
+<td valign="top">
+
+- Airtable
+- Antigravity
+- Lovable
+- Google AI Studio
+- Figma
+- n8n
+- Jira & Slack
+- Notion & Gamma
+- ChatGPT & Poe
+
+</td>
+</tr>
+</table>
+
+## 📊 GitHub overview
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=himanshurana7522&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=himanshurana7522&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+
+<img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=himanshurana7522&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
+## 🌱 Currently exploring
+
+AI product development · Agentic workflows · Retrieval-augmented generation (RAG) · LLM evaluation · Practical software development
 
 ---
 
-## Connect
+<div align="center">
 
-- **GitHub:** [@himanshurana7522](https://github.com/himanshurana7522)
-- **Email:** [himanshurana7522@gmail.com](mailto:himanshurana7522@gmail.com)
+**Let's connect and build something useful.**
 
----
+[GitHub](https://github.com/himanshurana7522) · [Email](mailto:himanshurana7522@gmail.com)
 
-<sub>Projects include independent case studies and prototypes. Any stated prototype, evaluation or assessment scope is described in the individual project repository; concepts and prototypes should not be interpreted as production deployments.</sub>
+<sub>Projects presented here include independent case studies and prototypes. They should not be interpreted as production deployments or measured business outcomes unless explicitly stated in the relevant repository.</sub>
+
+</div>
